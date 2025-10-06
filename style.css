@@ -1,0 +1,328 @@
+/* ------------------- */
+/* RESET & VARIÁVEIS   */
+/* ------------------- */
+:root {
+    --bg-color: #FDFBF8;
+    --text-color: #3D352E;
+    --primary-color: #A98A70;
+    --accent-color: #D4A373;
+    --header-font: 'Playfair Display', serif;
+    --body-font: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+h1, h2, h3 {
+    font-family: var(--header-font);
+    color: var(--text-color);
+    line-height: 1.2;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.5rem; margin-bottom: 2rem; text-align: center; }
+h3 { font-size: 1.5rem; }
+
+section {
+    padding: 6rem 0;
+}
+
+/* ------------------- */
+/* NAVBAR              */
+/* ------------------- */
+.navbar {
+    background-color: #f1efe7;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-family: var(--header-font);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.navbar .logo img {
+    height: 60px;
+    border-radius: 50%;
+}
+
+.navbar nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--primary-color);
+}
+
+
+/* ------------------- */
+/* SEÇÃO HERO          */
+/* ------------------- */
+.hero {
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px; /* Deslocamento para a navbar fixa */
+}
+
+.hero h1 {
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--accent-color);
+}
+
+/* ------------------- */
+/* SEÇÃO SOBRE         */
+/* ------------------- */
+.about {
+    background-color: #fff;
+}
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.profile-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--bg-color);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.about-text p {
+    margin-bottom: 1rem;
+}
+
+/* ------------------- */
+/* SEÇÃO PLANOS        */
+/* ------------------- */
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.plan-card {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.plan-card h3 {
+    margin-bottom: 1.5rem;
+}
+
+.plan-card ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.plan-card ul li {
+    margin-bottom: 0.8rem;
+}
+
+.price {
+    margin-bottom: 2rem;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 1rem;
+}
+
+.new-price {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.new-price small {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* Destaque do plano */
+.plan-card.featured {
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+    position: relative;
+}
+
+.featured-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+
+/* ------------------- */
+/* SEÇÃO PORTFÓLIO     */
+/* ------------------- */
+.portfolio {
+    background-color: #fff;
+}
+.case-study {
+    margin-bottom: 4rem;
+}
+.case-study h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.portfolio-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.portfolio-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* ------------------- */
+/* SEÇÃO CONTATO       */
+/* ------------------- */
+.contact {
+    text-align: center;
+}
+.contact p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+.contact-info a {
+    display: block;
+    margin: 1rem auto;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.contact-info a:hover {
+    color: var(--accent-color);
+}
+
+/* ------------------- */
+/* FOOTER              */
+/* ------------------- */
+footer {
+    background-color: var(--text-color);
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+
+/* ------------------- */
+/* RESPONSIVIDADE      */
+/* ------------------- */
+@media (max-width: 992px) {
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+    .plan-card.featured {
+        transform: scale(1);
+    }
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    
+    .navbar .container {
+        flex-direction: column;
+    }
+    .navbar nav {
+        margin-top: 0.5rem;
+    }
+    .navbar nav a {
+        margin: 0 0.5rem;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
