@@ -99,7 +99,7 @@ section {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding-top: 80px; /* Deslocamento para a navbar fixa */
+    padding-top: 140px; /* Deslocamento para a navbar fixa */
 }
 
 .hero h1 {
@@ -325,4 +325,66 @@ footer {
     .portfolio-grid {
         grid-template-columns: 1fr;
     }
+
+    /* ------------------- */
+/* RESPONSIVIDADE      */
+/* ------------------- */
+
+/* Ajustes para telas menores como tablets */
+@media (max-width: 992px) {
+    .plans-grid {
+        /* Transforma as 3 colunas de planos em uma única coluna */
+        grid-template-columns: 1fr;
+    }
+
+    .plan-card.featured {
+        /* Remove o zoom do plano em destaque para não ocupar espaço extra */
+        transform: scale(1);
+    }
+
+    .about-content {
+        /* Coloca a foto em cima do texto (em vez de lado a lado) */
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Ajustes para telas pequenas como celulares */
+@media (max-width: 768px) {
+    /* Diminui o tamanho das fontes principais */
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+
+    /* Reduz o espaçamento interno das seções para dar mais espaço ao conteúdo */
+    section {
+        padding: 3rem 1rem;
+    }
+
+    .navbar .container {
+        /* Permite que os links do menu quebrem a linha se não couberem */
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .navbar nav a {
+        /* Reduz o espaçamento entre os links do menu */
+        margin: 0 0.5rem;
+    }
+
+    .portfolio-grid {
+        /* Transforma as 3 colunas do portfólio em uma única coluna */
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        /* Reduz o espaçamento entre a foto e o texto */
+        gap: 2rem;
+    }
+
+    .profile-pic {
+        /* Garante que a foto não fique grande demais na tela do celular */
+        width: 250px;
+        height: 250px;
+    }
+}
 }

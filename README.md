@@ -24,13 +24,3 @@ O site é projetado para ser uma página única (one-page), facilitando a navega
 - **CSS3:** Para estilização, layout (Flexbox e Grid) e responsividade.
 - **Google Fonts:** Para carregar as fontes personalizadas (`Playfair Display` e `Montserrat`).
 
-
-## 🌐 Como Publicar (GitHub Pages)
-
-Você pode hospedar este site gratuitamente usando o GitHub Pages:
-
-1.  Faça o upload dos arquivos (`index.html` e `style.css`) para o seu repositório no GitHub.
-2.  No seu repositório, vá em `Settings` (Configurações).
-3.  No menu lateral, clique em `Pages`.
-4.  Em "Branch", selecione a branch `main` (ou `master`) e a pasta `/(root)`.
-5.  Clique em `Save`. Seu site estará disponível em `https://seu-usuario.github.io/nome-do-repositorio/` em alguns minutos.
