@@ -73,7 +73,7 @@ section {
 
 .navbar .logo img {
     height: 60px;
-    border-radius: 50%;
+    border-radius: 100%;
 }
 
 .navbar nav a {
