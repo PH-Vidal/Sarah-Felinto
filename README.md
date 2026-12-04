@@ -1,26 +1,20 @@
-# Portfólio de Social Media - Sarah Felinto
+# Sarah Felinto — Cobertura de Eventos & Audiovisual
 
-Este é o repositório do site de portfólio para Sarah Felinto, uma profissional de Social Media e Design. O site foi criado com base em uma identidade visual preexistente, com foco em apresentar seus serviços, portfólio e informações de contato de forma clara e elegante.
+Site institucional e portfólio one-page de **Sarah Felinto**, com foco em **Cobertura de Eventos & Audiovisual** em **Curitiba e Região**.
 
-## ✨ Visão Geral
+## Estrutura do Site
 
-O site é projetado para ser uma página única (one-page), facilitando a navegação do usuário e concentrando todas as informações importantes em um único fluxo. O design é limpo, profissional e totalmente responsivo, adaptando-se a desktops, tablets e celulares.
+- **Hero de impacto:** apresentação principal com espaço para foto ou vídeo de evento e botão direto para orçamento no WhatsApp.
+- **Sobre Mim:** apresentação pessoal, região de atendimento (`Curitiba e Região`) e link para o Instagram (`@sarahfelintomaker`).
+- **Cobertura & Entregas:** detalhamento das entregas (Stories em tempo real, Reels/TikTok, bastidores e entrevistas rápidas, entrega expressa e material bruto), tipos de evento atendidos e nota sobre prazo e disponibilização online dos arquivos.
+- **Portfólio:** vitrine 9:16 com filtros por categoria (*Casamento, Aniversário Infantil, Corporativo, Shows & Entretenimento, Despedida de Solteiro e Social Media*), preparada para vídeos verticais (Reels) e fotos.
+- **Contato & WhatsApp flutuante:** links diretos para WhatsApp `(41) 99168-5754`, Instagram `@sarahfelintomaker` e e-mail `contato.sarahfelinto@gmail.com`.
 
+## Como adicionar as mídias novas quando a Sarah enviar
 
-## 🚀 Funcionalidades
-
-- **Design Responsivo:** Layout que se ajusta perfeitamente a qualquer tamanho de tela.
-- **Seções Claras:**
-  - **Sobre Mim:** Apresentação da profissional.
-  - **Planos e Serviços:** Detalhamento dos pacotes oferecidos com preços.
-  - **Portfólio:** Galeria de trabalhos realizados (casos de sucesso).
-  - **Contato:** Informações diretas para orçamento e contato via WhatsApp e E-mail.
-- **Identidade Visual Consistente:** Cores, fontes e estilo baseados no material de apresentação original.
-- **Fácil de Customizar:** O código é comentado e estruturado para facilitar a alteração de textos, imagens e informações.
-
-## 🛠️ Tecnologias Utilizadas
-
-- **HTML5:** Para a estrutura e semântica do conteúdo.
-- **CSS3:** Para estilização, layout (Flexbox e Grid) e responsividade.
-- **Google Fonts:** Para carregar as fontes personalizadas (`Playfair Display` e `Montserrat`).
-
+1. **Nova logo:** salve em `images/logo-sarah-felinto-nova.png` (ou `.svg`) e troque o bloco `.logo-wordmark` no `<header>` de `index.html` pelo `<img>` comentado logo acima dele.
+2. **Mídia do Hero (foto ou vídeo de evento):** salve em `images/hero-evento.jpg` ou `videos/hero-evento.mp4` e substitua `.hero-placeholder` em `index.html` usando o trecho comentado em `.hero-frame`.
+3. **Nova foto "Sobre Mim":** substitua o arquivo `images/sarah-felinto-perfil.jpg` (proporção ideal 4:5).
+4. **Vídeos verticais (Reels 9:16) e fotos do Portfólio:** salve os vídeos em uma pasta `videos/` (MP4 leve) e capas/fotos em `images/`. Em cada `.portfolio-media` do `index.html`, substitua o `.media-placeholder` pelo bloco `<video>` + `<button class="reel-play-btn">` ou `<img>` já documentado nos comentários.
+5. **Imagem de compartilhamento (WhatsApp/Instagram):** atualize `images/og-image.jpg` (1200×630) com a nova identidade.
+6. **Plataforma de entrega dos materiais:** se ela confirmar que envia via Google Drive, basta ajustar o texto em `.delivery-note` no `index.html`.

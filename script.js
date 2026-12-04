@@ -1,65 +1,102 @@
-document.querySelectorAll('[data-carousel]').forEach((carousel) => {
-    const track = carousel.querySelector('.portfolio-grid');
-    const slides = Array.from(track.querySelectorAll('img'));
-    const prevBtn = carousel.querySelector('.carousel-btn.prev');
-    const nextBtn = carousel.querySelector('.carousel-btn.next');
-    const dotsContainer = carousel.querySelector('.carousel-dots');
+// Menu mobile (hambúrguer)
+const navToggle = document.querySelector('.nav-toggle');
+const navLinks = document.querySelector('.nav-links');
 
-    if (slides.length <= 1) return;
+if (navToggle && navLinks) {
+    const closeMenu = () => {
+        navLinks.classList.remove('is-open');
+        navToggle.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+    };
 
-    let currentIndex = 0;
-
-    // Cria as bolinhas indicadoras
-    const dots = slides.map((_, index) => {
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = 'carousel-dot' + (index === 0 ? ' active' : '');
-        dot.setAttribute('aria-label', `Ir para imagem ${index + 1}`);
-        dot.addEventListener('click', () => goToSlide(index));
-        dotsContainer.appendChild(dot);
-        return dot;
+    navToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('is-open');
+        navToggle.classList.toggle('is-open', isOpen);
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+        navToggle.setAttribute('aria-label', isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
     });
 
-    function updateControls(index) {
-        currentIndex = index;
-        dots.forEach((dot, i) => {
-            dot.classList.toggle('active', i === index);
-            dot.setAttribute('aria-current', i === index ? 'true' : 'false');
-        });
-        prevBtn.disabled = index === 0;
-        nextBtn.disabled = index === slides.length - 1;
+    navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && navLinks.classList.contains('is-open')) {
+            closeMenu();
+            navToggle.focus();
+        }
+    });
+}
+
+// Reprodução de vídeos verticais (Reels) no portfólio
+const reelVideos = Array.from(document.querySelectorAll('.portfolio-media video'));
+
+const pauseAllReels = (exceptVideo = null) => {
+    reelVideos.forEach((video) => {
+        if (video !== exceptVideo && !video.paused) {
+            video.pause();
+        }
+    });
+};
+
+reelVideos.forEach((video) => {
+    const mediaBox = video.closest('.portfolio-media');
+    const playBtn = mediaBox ? mediaBox.querySelector('.reel-play-btn') : null;
+
+    const togglePlay = () => {
+        if (video.paused) {
+            pauseAllReels(video);
+            video.play();
+        } else {
+            video.pause();
+        }
+    };
+
+    video.addEventListener('click', togglePlay);
+    if (playBtn) {
+        playBtn.addEventListener('click', togglePlay);
     }
 
-    function goToSlide(index) {
-        const clamped = Math.max(0, Math.min(index, slides.length - 1));
-        const target = slides[clamped];
-        const scrollLeft = target.offsetLeft - (track.clientWidth - target.clientWidth) / 2;
-        track.scrollTo({ left: scrollLeft, behavior: 'smooth' });
-        updateControls(clamped);
-    }
+    video.addEventListener('play', () => {
+        if (mediaBox) mediaBox.classList.add('is-playing');
+    });
 
-    prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
-    nextBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
+    video.addEventListener('pause', () => {
+        if (mediaBox) mediaBox.classList.remove('is-playing');
+    });
 
-    // Atualiza a bolinha ativa ao deslizar com o dedo
-    let scrollTimer;
-    track.addEventListener('scroll', () => {
-        clearTimeout(scrollTimer);
-        scrollTimer = setTimeout(() => {
-            const trackCenter = track.scrollLeft + track.clientWidth / 2;
-            let closestIndex = 0;
-            let minDist = Infinity;
-            slides.forEach((slide, i) => {
-                const slideCenter = slide.offsetLeft + slide.clientWidth / 2;
-                const dist = Math.abs(trackCenter - slideCenter);
-                if (dist < minDist) {
-                    minDist = dist;
-                    closestIndex = i;
+    video.addEventListener('ended', () => {
+        if (mediaBox) mediaBox.classList.remove('is-playing');
+    });
+});
+
+// Filtros por categoria do portfólio
+const filterButtons = document.querySelectorAll('.filter-btn');
+const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+if (filterButtons.length && portfolioCards.length) {
+    filterButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            const selected = button.dataset.filter;
+
+            filterButtons.forEach((btn) => {
+                const isActive = btn === button;
+                btn.classList.toggle('active', isActive);
+                btn.setAttribute('aria-pressed', String(isActive));
+            });
+
+            portfolioCards.forEach((card) => {
+                const matches = selected === 'all' || card.dataset.category === selected;
+                card.classList.toggle('is-hidden', !matches);
+
+                if (!matches) {
+                    const hiddenVideo = card.querySelector('video');
+                    if (hiddenVideo && !hiddenVideo.paused) {
+                        hiddenVideo.pause();
+                    }
                 }
             });
-            updateControls(closestIndex);
-        }, 60);
-    }, { passive: true });
-
-    updateControls(0);
-});
+        });
+    });
+}

@@ -3,37 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sarah Felinto | Social Media &amp; Design para Marcas</title>
-    <meta name="description" content="Portfólio de Sarah Felinto, especialista em Social Media e Design. Gestão de Instagram, criação de conteúdo estratégico, artes profissionais e planos mensais para marcas e profissionais.">
+    <title>Sarah Felinto | Cobertura de Eventos &amp; Audiovisual em Curitiba</title>
+    <meta name="description" content="Cobertura de eventos e audiovisual em Curitiba e Região com Sarah Felinto. Cobertura em tempo real nos Stories (Storymaker), Reels, bastidores, entrega expressa e orçamento personalizado.">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Sarah Felinto">
-    <meta name="theme-color" content="#f1efe7">
+    <meta name="theme-color" content="#FAF8F4">
 
-    <!-- Atualize o domínio definitivo em canonical e og:url antes de publicar -->
+    <!-- Atualize o domínio definitivo em canonical e og:url quando definir o endereço final -->
     <link rel="canonical" href="https://sarahfelinto.com.br/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
     <!-- Open Graph / WhatsApp / Instagram / LinkedIn -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:site_name" content="Sarah Felinto Social Media">
-    <meta property="og:title" content="Sarah Felinto | Social Media &amp; Design">
-    <meta property="og:description" content="Soluções criativas em Design e Social Media. Conheça os planos, casos de sucesso e solicite um orçamento.">
+    <meta property="og:site_name" content="Sarah Felinto">
+    <meta property="og:title" content="Sarah Felinto | Cobertura de Eventos &amp; Audiovisual">
+    <meta property="og:description" content="Cobertura em tempo real nos Stories, vídeos curtos (Reels), bastidores e entrega expressa em Curitiba e Região. Solicite um orçamento personalizado.">
     <meta property="og:url" content="https://sarahfelinto.com.br/">
+    <!-- Atualize images/og-image.jpg (1200x630) quando a nova identidade/fotos chegarem -->
     <meta property="og:image" content="https://sarahfelinto.com.br/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Logo Sarah Felinto Social Media">
+    <meta property="og:image:alt" content="Sarah Felinto — Cobertura de Eventos e Audiovisual">
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Sarah Felinto | Social Media &amp; Design">
-    <meta name="twitter:description" content="Gestão de redes sociais, design para Instagram e estratégia digital para marcas e profissionais.">
+    <meta name="twitter:title" content="Sarah Felinto | Cobertura de Eventos &amp; Audiovisual">
+    <meta name="twitter:description" content="Cobertura de eventos em tempo real, Reels, bastidores e entrega expressa em Curitiba e Região.">
     <meta name="twitter:image" content="https://sarahfelinto.com.br/images/og-image.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 
@@ -42,17 +43,23 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "name": "Sarah Felinto - Social Media & Design",
-      "description": "Serviços de Social Media, gestão de Instagram, criação de conteúdo estratégico e design para marcas e profissionais.",
+      "name": "Sarah Felinto — Cobertura de Eventos & Audiovisual",
+      "description": "Cobertura de eventos e produção audiovisual em Curitiba e Região: Stories em tempo real (Storymaker), Reels, bastidores, entrevistas rápidas, entrega expressa e material bruto.",
       "url": "https://sarahfelinto.com.br/",
       "image": "https://sarahfelinto.com.br/images/og-image.jpg",
       "telephone": "+55-41-99168-5754",
       "email": "contato.sarahfelinto@gmail.com",
-      "areaServed": "BR",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Curitiba e Região, PR, Brasil"
+      },
+      "sameAs": [
+        "https://www.instagram.com/sarahfelintomaker/"
+      ],
       "founder": {
         "@type": "Person",
         "name": "Sarah Felinto",
-        "jobTitle": "Social Media e Designer"
+        "jobTitle": "Cobertura de Eventos & Audiovisual"
       }
     }
     </script>
@@ -61,149 +68,492 @@
 
     <header class="navbar">
         <div class="container">
-            <a href="#" class="logo" aria-label="Início - Sarah Felinto Social Media">
-                <img src="images/logo-sarah-felinto.jpg" alt="Logo Sarah Felinto Social Media" width="420" height="161" fetchpriority="high">
+            <a href="#" class="logo" aria-label="Início - Sarah Felinto Cobertura de Eventos e Audiovisual">
+                <!--
+                  Quando a Sarah enviar a logo nova, substitua o bloco .logo-wordmark abaixo por:
+                  <img src="images/logo-sarah-felinto-nova.png" alt="Logo Sarah Felinto — Cobertura de Eventos e Audiovisual" width="220" height="60" fetchpriority="high">
+                -->
+                <span class="logo-wordmark">
+                    <span class="logo-name">Sarah Felinto</span>
+                    <span class="logo-sub">Eventos &amp; Audiovisual</span>
+                </span>
             </a>
-            <nav aria-label="Navegação principal">
+
+            <button
+                type="button"
+                class="nav-toggle"
+                aria-label="Abrir menu de navegação"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="primary-nav" class="nav-links" aria-label="Navegação principal">
                 <a href="#sobre">Sobre</a>
-                <a href="#planos">Planos</a>
+                <a href="#cobertura">Cobertura</a>
                 <a href="#portfolio">Portfólio</a>
                 <a href="#contato">Contato</a>
+                <a
+                    href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20cobertura%20de%20evento."
+                    class="nav-cta"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Orçamento
+                </a>
             </nav>
         </div>
     </header>
 
     <main>
-        <section class="hero">
-            <div class="container">
-                <span class="hero-eyebrow">Sarah Felinto • Social Media &amp; Design</span>
-                <h1>Soluções Criativas em Design e Social Media</h1>
-                <p>Transformo ideias em experiências visuais que conectam, engajam e geram resultados para marcas e profissionais.</p>
-                <a href="#planos" class="cta-button">Conheça os Planos</a>
+        <!-- HERO DE IMPACTO -->
+        <section class="hero" aria-label="Apresentação">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Curitiba e Região • Audiovisual</span>
+                    <h1>Cobertura de Eventos &amp; Audiovisual</h1>
+                    <p class="hero-lead">
+                        Registros em tempo real, vídeos curtos e bastidores com estética leve e autêntica para eternizar cada detalhe do seu evento.
+                    </p>
+                    <div class="hero-actions">
+                        <a
+                            href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20cobertura%20de%20evento."
+                            class="cta-button"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Solicitar orçamento
+                        </a>
+                        <a href="#portfolio" class="cta-button cta-secondary">
+                            Ver portfólio
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-frame">
+                        <!--
+                          DESTAQUE DO HERO (quando a Sarah enviar o vídeo ou foto principal):
+                          Opção 1 — Vídeo em loop silencioso:
+                          <video src="videos/hero-evento.mp4" poster="images/hero-evento-poster.jpg" autoplay muted loop playsinline></video>
+
+                          Opção 2 — Foto de destaque:
+                          <img src="images/hero-evento.jpg" alt="Bastidores de cobertura audiovisual de evento por Sarah Felinto" width="900" height="1125" fetchpriority="high">
+                        -->
+                        <div class="media-placeholder hero-placeholder" aria-label="Espaço reservado para foto ou vídeo de destaque de evento">
+                            <span class="placeholder-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                </svg>
+                            </span>
+                            <span class="placeholder-kicker">Destaque Audiovisual</span>
+                            <p class="placeholder-note">Espaço preparado para vídeo ou foto de impacto de evento</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
+        <!-- SOBRE MIM -->
         <section id="sobre" class="about">
             <div class="container">
                 <div class="about-content">
-                    <img src="images/sarah-felinto-perfil.jpg" alt="Retrato de Sarah Felinto, especialista em Social Media e Design" class="profile-pic" width="720" height="540" loading="lazy" decoding="async">
+                    <div class="about-photo-wrap">
+                        <!-- Substitua images/sarah-felinto-perfil.jpg pela nova foto da Sarah quando ela enviar -->
+                        <img
+                            src="images/sarah-felinto-perfil.jpg"
+                            alt="Retrato de Sarah Felinto, especialista em Cobertura de Eventos e Audiovisual"
+                            class="profile-pic"
+                            width="720"
+                            height="900"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
                     <div class="about-text">
+                        <span class="eyebrow">Sobre mim</span>
                         <h2>Olá! Sou Sarah Felinto</h2>
-                        <p>Com atuação em publicidade, design e social media, ajudo marcas e profissionais a se destacarem no digital, unindo estratégia e criatividade para construir uma comunicação autêntica, relevante e impactante.</p>
-                        <p><strong>Meu objetivo é potencializar resultados e fortalecer a presença de quem acredita no poder de uma marca bem posicionada.</strong></p>
+                        <p>
+                            Com atuação em cobertura de eventos, audiovisual, publicidade e social media, ajudo pessoas, marcas e profissionais a registrarem e se destacarem no digital, unindo estratégia, olhar sensível e criatividade para construir uma comunicação autêntica, relevante e impactante.
+                        </p>
+                        <p class="about-highlight">
+                            Meu objetivo é eternizar momentos, potencializar resultados e fortalecer a presença de quem acredita no poder de uma comunicação bem posicionada.
+                        </p>
+                        <div class="about-meta">
+                            <span class="meta-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Curitiba e Região
+                            </span>
+                            <a
+                                href="https://www.instagram.com/sarahfelintomaker/"
+                                class="meta-item meta-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                                @sarahfelintomaker
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="planos" class="plans">
+        <!-- COBERTURA & ENTREGAS (ORÇAMENTO PERSONALIZADO) -->
+        <section id="cobertura" class="services">
             <div class="container">
-                <h2>Meus Planos, Seu Investimento</h2>
-                <div class="plans-grid">
-                    <article class="plan-card">
-                        <h3>Plano Basic</h3>
-                        <ul>
-                            <li>Criação ou recriação do Instagram</li>
-                            <li>Capas de destaques e biografia</li>
-                            <li>Estratégias digitais</li>
-                            <li>Criação de conteúdo (pesquisas e legendas)</li>
-                            <li>8 designs (posts) mensais - 2 por semana</li>
-                        </ul>
-                        <div class="price">
-                            <span class="old-price">De R$787,97</span>
-                            <span class="new-price">R$551,79<small>/mensal</small></span>
-                        </div>
-                        <a href="#contato" class="cta-button">Contratar Plano</a>
+                <div class="section-header">
+                    <span class="eyebrow">Cobertura &amp; Entregas</span>
+                    <h2>O que entra na sua cobertura</h2>
+                    <p class="section-subtitle">
+                        Cada evento tem um ritmo único. As entregas são combinadas em orçamento personalizado, sob medida para o que você precisa.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <span class="service-number">01</span>
+                        <h3>Tempo Real nos Stories</h3>
+                        <p>Cobertura ao vivo (Storymaker) com registros dinâmicos e leves para compartilhar a energia do evento enquanto ele acontece.</p>
                     </article>
 
-                    <article class="plan-card featured">
-                        <span class="featured-badge">Mais Popular</span>
-                        <h3>Plano Plus</h3>
-                        <ul>
-                            <li>Tudo do Plano Basic +</li>
-                            <li>12 designs (posts) mensais - 3 por semana</li>
-                            <li>Templates de stories</li>
-                            <li>Roteiros para vídeos curtos (Reels e Stories)</li>
-                        </ul>
-                        <div class="price">
-                            <span class="old-price">De R$997,97</span>
-                            <span class="new-price">R$698,79<small>/mensal</small></span>
-                        </div>
-                        <a href="#contato" class="cta-button">Contratar Plano</a>
+                    <article class="service-card">
+                        <span class="service-number">02</span>
+                        <h3>Vídeos Curtos (Reels &amp; TikTok)</h3>
+                        <p>Gravação e edição no formato vertical, com narrativa, ritmo e acabamento pensados para engajar nas redes sociais.</p>
                     </article>
 
-                    <article class="plan-card">
-                        <h3>Plano Master</h3>
-                        <ul>
-                            <li>Tudo do Plano Plus +</li>
-                            <li>16 designs (posts) mensais - 4 por semana</li>
-                            <li>Edição de vídeos curtos (Reels, Stories)</li>
-                            <li>Consultoria mensal de 1h</li>
-                            <li>Planejamento de campanhas e promoções</li>
-                        </ul>
-                        <div class="price">
-                            <span class="old-price">De R$1.755</span>
-                            <span class="new-price">R$1.350<small>/mensal</small></span>
-                        </div>
-                        <a href="#contato" class="cta-button">Contratar Plano</a>
+                    <article class="service-card">
+                        <span class="service-number">03</span>
+                        <h3>Bastidores &amp; Entrevistas Rápidas</h3>
+                        <p>Captação de detalhes espontâneos, preparativos e depoimentos curtos que dão proximidade e personalidade ao registro.</p>
                     </article>
+
+                    <article class="service-card">
+                        <span class="service-number">04</span>
+                        <h3>Entrega Expressa</h3>
+                        <p>Agilidade para publicar no momento certo: entregas editadas no mesmo dia ou em até 24h/48h após o evento.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">05</span>
+                        <h3>Material Bruto Incluso</h3>
+                        <p>Acesso aos vídeos e registros captados sem edição para você guardar, reaproveitar e usar livremente depois.</p>
+                    </article>
+                </div>
+
+                <!-- Todos os tipos de evento com o mesmo destaque -->
+                <div class="event-types" aria-label="Tipos de eventos atendidos">
+                    <p class="event-types-label">Atendimento para todos os tipos de evento</p>
+                    <ul class="event-tags">
+                        <li>Casamentos</li>
+                        <li>Aniversários Infantis</li>
+                        <li>Eventos Corporativos</li>
+                        <li>Shows &amp; Entretenimento</li>
+                        <li>Despedidas de Solteiro</li>
+                        <li>Vídeos Institucionais</li>
+                    </ul>
+                </div>
+
+                <!-- Nota sobre prazo e disponibilização dos materiais (confirmar com a Sarah se deseja citar Google Drive explicitamente) -->
+                <div class="delivery-note">
+                    <span class="delivery-note-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </span>
+                    <p>
+                        <strong>Prazo e disponibilização dos materiais:</strong> os conteúdos editados seguem entrega expressa (no mesmo dia ou em até 24h/48h) e tanto os arquivos finais quanto o material bruto são disponibilizados online com acesso organizado para download.
+                    </p>
+                </div>
+
+                <div class="services-cta">
+                    <a
+                        href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20personalizado%20para%20cobertura%20de%20evento."
+                        class="cta-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Pedir orçamento no WhatsApp
+                    </a>
                 </div>
             </div>
         </section>
 
+        <!-- PORTFÓLIO COM SUPORTE A VÍDEOS VERTICAIS (REELS) E FOTOS -->
         <section id="portfolio" class="portfolio">
             <div class="container">
-                <h2>Casos de Sucesso</h2>
-
-                <div class="case-study">
-                    <h3>Dr. Ricardo Souza | Fisioterapia &amp; Osteopatia</h3>
-                    <div class="portfolio-carousel" data-carousel>
-                        <button type="button" class="carousel-btn prev" aria-label="Imagem anterior de Dr. Ricardo Souza">&#8249;</button>
-                        <div class="portfolio-grid" role="region" aria-label="Galeria Dr. Ricardo Souza">
-                            <img src="images/portfolio-dr-ricardo-souza-1.jpg" alt="Capa de carrossel para Instagram de Dr. Ricardo Souza Fisioterapia com o título Quem é Ricardo Souza" width="800" height="1000" loading="lazy" decoding="async">
-                            <img src="images/portfolio-dr-ricardo-souza-2.jpg" alt="Slide de carrossel para Instagram de Dr. Ricardo Souza destacando triathlon e fisioterapia esportiva" width="800" height="1000" loading="lazy" decoding="async">
-                            <img src="images/portfolio-dr-ricardo-souza-3.jpg" alt="Slide final de carrossel para Instagram de Dr. Ricardo Souza com chamada para agendamento de consulta" width="800" height="1000" loading="lazy" decoding="async">
-                        </div>
-                        <button type="button" class="carousel-btn next" aria-label="Próxima imagem de Dr. Ricardo Souza">&#8250;</button>
-                        <div class="carousel-dots" aria-label="Selecionar imagem"></div>
-                    </div>
+                <div class="section-header">
+                    <span class="eyebrow">Portfólio</span>
+                    <h2>Reels &amp; Registros de Eventos</h2>
+                    <p class="section-subtitle">
+                        Explore diferentes formatos de cobertura em vídeo vertical e registros reais.
+                    </p>
                 </div>
 
-                <div class="case-study">
-                    <h3>Camarim da Beleza | Antônia Souza</h3>
-                    <div class="portfolio-carousel" data-carousel>
-                        <button type="button" class="carousel-btn prev" aria-label="Imagem anterior de Camarim da Beleza">&#8249;</button>
-                        <div class="portfolio-grid" role="region" aria-label="Galeria Camarim da Beleza">
-                            <img src="images/portfolio-camarim-da-beleza-1.jpg" alt="Arte promocional de Dia das Meninas criada para o Instagram do salão Camarim da Beleza" width="800" height="1000" loading="lazy" decoding="async">
-                            <img src="images/portfolio-camarim-da-beleza-2.jpg" alt="Post de Agenda Aberta para penteados, maquiagem e cabelos criado para o Camarim da Beleza" width="800" height="1000" loading="lazy" decoding="async">
-                            <img src="images/portfolio-camarim-da-beleza-3.jpg" alt="Post da campanha Outubro Rosa de prevenção ao câncer de mama criado para o Camarim da Beleza" width="800" height="1000" loading="lazy" decoding="async">
-                        </div>
-                        <button type="button" class="carousel-btn next" aria-label="Próxima imagem de Camarim da Beleza">&#8250;</button>
-                        <div class="carousel-dots" aria-label="Selecionar imagem"></div>
-                    </div>
+                <div class="portfolio-filters" role="group" aria-label="Filtrar portfólio por tipo de evento">
+                    <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Todos</button>
+                    <button type="button" class="filter-btn" data-filter="casamento" aria-pressed="false">Casamento</button>
+                    <button type="button" class="filter-btn" data-filter="aniversario" aria-pressed="false">Aniversário Infantil</button>
+                    <button type="button" class="filter-btn" data-filter="corporativo" aria-pressed="false">Corporativo</button>
+                    <button type="button" class="filter-btn" data-filter="entretenimento" aria-pressed="false">Shows &amp; Entretenimento</button>
+                    <button type="button" class="filter-btn" data-filter="despedida" aria-pressed="false">Despedida de Solteiro</button>
+                    <button type="button" class="filter-btn" data-filter="social-media" aria-pressed="false">Social Media</button>
                 </div>
 
+                <!--
+                  COMO ADICIONAR VÍDEOS VERTICAIS (REELS 9:16) OU FOTOS:
+                  Dentro de qualquer .portfolio-media, substitua o .media-placeholder por:
+
+                  Para VÍDEO VERTICAL (MP4):
+                  <video class="reel-video" src="videos/casamento-01.mp4" poster="images/casamento-01-capa.jpg" playsinline loop preload="metadata"></video>
+                  <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                  </button>
+
+                  Para FOTO VERTICAL:
+                  <img src="images/casamento-01.jpg" alt="Descrição da foto do evento" width="720" height="1280" loading="lazy" decoding="async">
+                -->
+                <div class="portfolio-grid" data-portfolio-grid>
+                    <article class="portfolio-card" data-category="casamento">
+                        <div class="portfolio-media">
+                            <div class="media-placeholder reel-placeholder">
+                                <span class="placeholder-badge">Reels 9:16</span>
+                                <span class="placeholder-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                    </svg>
+                                </span>
+                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Casamento</span>
+                            <h3>Cobertura de Casamento</h3>
+                            <p>Stories em tempo real, bastidores e vídeo vertical.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="aniversario">
+                        <div class="portfolio-media">
+                            <div class="media-placeholder reel-placeholder">
+                                <span class="placeholder-badge">Reels 9:16</span>
+                                <span class="placeholder-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                    </svg>
+                                </span>
+                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Aniversário Infantil</span>
+                            <h3>Aniversário Infantil</h3>
+                            <p>Detalhes espontâneos, família e edição leve para redes.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="corporativo">
+                        <div class="portfolio-media">
+                            <div class="media-placeholder reel-placeholder">
+                                <span class="placeholder-badge">Reels 9:16</span>
+                                <span class="placeholder-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                    </svg>
+                                </span>
+                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Corporativo</span>
+                            <h3>Eventos Corporativos</h3>
+                            <p>Cobertura audiovisual, entrevistas rápidas e bastidores.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="entretenimento">
+                        <div class="portfolio-media">
+                            <div class="media-placeholder reel-placeholder">
+                                <span class="placeholder-badge">Reels 9:16</span>
+                                <span class="placeholder-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                    </svg>
+                                </span>
+                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Shows &amp; Entretenimento</span>
+                            <h3>Shows &amp; Entretenimento</h3>
+                            <p>Energia do palco e do público em cobertura dinâmica.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="despedida">
+                        <div class="portfolio-media">
+                            <div class="media-placeholder reel-placeholder">
+                                <span class="placeholder-badge">Reels 9:16</span>
+                                <span class="placeholder-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                    </svg>
+                                </span>
+                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Despedida de Solteiro</span>
+                            <h3>Despedida de Solteiro</h3>
+                            <p>Registros autênticos, bastidores e edição ágil para Stories e Reels.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="social-media">
+                        <div class="portfolio-media">
+                            <div class="media-placeholder reel-placeholder">
+                                <span class="placeholder-badge">Reels 9:16</span>
+                                <span class="placeholder-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                                    </svg>
+                                </span>
+                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Social Media</span>
+                            <h3>Vídeos Institucionais</h3>
+                            <p>Produção audiovisual sob medida para marcas e negócios.</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
+        <!-- CONTATO -->
         <section id="contato" class="contact">
-            <div class="container">
-                <h2>Precisa de um plano personalizado?</h2>
-                <p>Vamos conversar sobre o seu projeto. Faça seu orçamento!</p>
-                <div class="contact-info">
-                    <a href="mailto:contato.sarahfelinto@gmail.com">contato.sarahfelinto@gmail.com</a>
-                    <a href="https://wa.me/5541991685754" target="_blank" rel="noopener noreferrer">(41) 99168-5754 (WhatsApp)</a>
+            <div class="container contact-inner">
+                <span class="eyebrow">Vamos conversar</span>
+                <h2>Solicite seu orçamento personalizado</h2>
+                <p class="contact-lead">
+                    Atendimento em <strong>Curitiba e Região</strong>. Chame no WhatsApp para consultar disponibilidade de data e montar a cobertura ideal para o seu evento.
+                </p>
+
+                <a
+                    href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20cobertura%20de%20evento."
+                    class="cta-button cta-whatsapp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.82 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+                    </svg>
+                    Chamar no WhatsApp
+                </a>
+
+                <div class="contact-links">
+                    <a
+                        href="https://www.instagram.com/sarahfelintomaker/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        @sarahfelintomaker
+                    </a>
+                    <a
+                        href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20cobertura%20de%20evento."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        (41) 99168-5754
+                    </a>
+                    <a href="mailto:contato.sarahfelinto@gmail.com">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        contato.sarahfelinto@gmail.com
+                    </a>
                 </div>
             </div>
         </section>
-
     </main>
 
     <footer>
-        <div class="container">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <p class="footer-title">Sarah Felinto</p>
+                <p class="footer-sub">Cobertura de Eventos &amp; Audiovisual • Curitiba e Região</p>
+            </div>
+            <div class="footer-social" aria-label="Redes sociais e contato">
+                <a
+                    href="https://www.instagram.com/sarahfelintomaker/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram @sarahfelintomaker"
+                >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a
+                    href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20cobertura%20de%20evento."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp de Sarah Felinto"
+                >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.82 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+                    </svg>
+                </a>
+                <a href="mailto:contato.sarahfelinto@gmail.com" aria-label="E-mail de Sarah Felinto">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="container footer-copy">
             <p>&copy; 2026 Sarah Felinto. Todos os direitos reservados.</p>
         </div>
     </footer>
+
+    <!-- Botão flutuante fixo do WhatsApp -->
+    <a
+        href="https://wa.me/5541991685754?text=Ol%C3%A1%20Sarah!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20cobertura%20de%20evento."
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Solicitar orçamento pelo WhatsApp"
+        title="Falar no WhatsApp"
+    >
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.82 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+        </svg>
+    </a>
 
     <script src="script.js" defer></script>
 </body>
