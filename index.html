@@ -24,12 +24,12 @@
     <meta property="og:image" content="https://sarahfelinto.com.br/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Sarah Felinto — Cobertura de Eventos e Audiovisual">
+    <meta property="og:image:alt" content="Sarah Felinto — Conteúdo Mobile, Cobertura de Eventos e Audiovisual em Curitiba">
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Sarah Felinto | Cobertura de Eventos &amp; Audiovisual">
-    <meta name="twitter:description" content="Cobertura de eventos em tempo real, Reels, bastidores e entrega expressa em Curitiba e Região.">
+    <meta name="twitter:description" content="Conteúdo mobile e cobertura de eventos em tempo real nos Stories (Storymaker), Reels, bastidores e vídeos institucionais em Curitiba e Região.">
     <meta name="twitter:image" content="https://sarahfelinto.com.br/images/og-image.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,25 +42,146 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Sarah Felinto — Cobertura de Eventos & Audiovisual",
-      "description": "Cobertura de eventos, conteúdo mobile e produção audiovisual em Curitiba e Região: Stories em tempo real (Storymaker), Reels, bastidores, entrevistas rápidas, entrega expressa e material bruto.",
-      "url": "https://sarahfelinto.com.br/",
-      "image": "https://sarahfelinto.com.br/images/og-image.jpg",
-      "telephone": "+55-41-99168-5754",
-      "email": "contato.sarahfelinto@gmail.com",
-      "areaServed": {
-        "@type": "Place",
-        "name": "Curitiba e Região, PR, Brasil"
-      },
-      "sameAs": [
-        "https://www.instagram.com/sarahfelintomaker/"
-      ],
-      "founder": {
-        "@type": "Person",
-        "name": "Sarah Felinto",
-        "jobTitle": "Cobertura de Eventos & Audiovisual"
-      }
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://sarahfelinto.com.br/#service",
+          "name": "Sarah Felinto — Cobertura de Eventos & Audiovisual",
+          "alternateName": "Sarah Felinto Conteúdo Mobile",
+          "description": "Cobertura de eventos, conteúdo mobile e produção audiovisual em Curitiba e Região: Stories em tempo real (Storymaker), Reels, bastidores, entrevistas rápidas, vídeos institucionais, entrega expressa e material bruto via Google Drive.",
+          "url": "https://sarahfelinto.com.br/",
+          "image": "https://sarahfelinto.com.br/images/og-image.jpg",
+          "telephone": "+55-41-99168-5754",
+          "email": "contato.sarahfelinto@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Curitiba",
+            "addressRegion": "PR",
+            "addressCountry": "BR"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Curitiba e Região, PR, Brasil"
+          },
+          "sameAs": [
+            "https://www.instagram.com/sarahfelintomaker/"
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Sarah Felinto",
+            "jobTitle": "Storymaker e Produtora de Conteúdo Mobile e Audiovisual",
+            "image": "https://sarahfelinto.com.br/images/sarah-felinto-perfil.jpg",
+            "sameAs": [
+              "https://www.instagram.com/sarahfelintomaker/"
+            ]
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Serviços de Cobertura de Eventos & Audiovisual",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Tempo Real nos Stories (Storymaker)",
+                  "description": "Cobertura ao vivo nos Stories com registros dinâmicos e leves durante o evento em Curitiba e Região."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vídeos Curtos (Reels & TikTok)",
+                  "description": "Gravação e edição em formato vertical 9:16 para casamentos, aniversários infantis, eventos sociais, corporativos e shows."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Bastidores & Entrevistas Rápidas",
+                  "description": "Captação espontânea de detalhes, preparativos e depoimentos curtos durante eventos."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vídeos Institucionais",
+                  "description": "Produção de vídeos institucionais e conteúdo criativo para redes sociais com entrega em até 7 dias úteis via Google Drive."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://sarahfelinto.com.br/#portfolio",
+          "name": "Portfólio Audiovisual — Sarah Felinto",
+          "itemListElement": [
+            {
+              "@type": "VideoObject",
+              "position": 1,
+              "name": "Making Of da Noiva — Casamento Camilly & Edvan",
+              "description": "Cobertura audiovisual de casamento em vídeo vertical: bastidores e preparativos da noiva com estética leve.",
+              "thumbnailUrl": "https://sarahfelinto.com.br/images/casamento-making-of-capa.jpg",
+              "contentUrl": "https://sarahfelinto.com.br/videos/casamento-making-of.mp4",
+              "uploadDate": "2026-12-06T00:00:00-03:00",
+              "duration": "PT23S"
+            },
+            {
+              "@type": "VideoObject",
+              "position": 2,
+              "name": "Aniversário da Luiza — Cobertura Infantil",
+              "description": "Cobertura de aniversário infantil com detalhes da decoração, espontaneidade e edição leve para redes sociais.",
+              "thumbnailUrl": "https://sarahfelinto.com.br/images/aniversario-luiza-capa.jpg",
+              "contentUrl": "https://sarahfelinto.com.br/videos/aniversario-luiza.mp4",
+              "uploadDate": "2026-12-06T00:00:00-03:00",
+              "duration": "PT53S"
+            },
+            {
+              "@type": "VideoObject",
+              "position": 3,
+              "name": "Inauguração Grupo RFK — Evento Corporativo",
+              "description": "Cobertura audiovisual de cerimônia corporativa e bastidores em vídeo vertical.",
+              "thumbnailUrl": "https://sarahfelinto.com.br/images/rfk-cerimonia-capa.jpg",
+              "contentUrl": "https://sarahfelinto.com.br/videos/rfk-cerimonia.mp4",
+              "uploadDate": "2026-12-06T00:00:00-03:00",
+              "duration": "PT31S"
+            },
+            {
+              "@type": "VideoObject",
+              "position": 4,
+              "name": "RFK — Festa & Show",
+              "description": "Cobertura dinâmica de show e entretenimento captando a energia do palco e do público.",
+              "thumbnailUrl": "https://sarahfelinto.com.br/images/rfk-festa-show-capa.jpg",
+              "contentUrl": "https://sarahfelinto.com.br/videos/rfk-festa-show.mp4",
+              "uploadDate": "2026-12-06T00:00:00-03:00",
+              "duration": "PT48S"
+            },
+            {
+              "@type": "VideoObject",
+              "position": 5,
+              "name": "Entrada da Noiva — Casamento Camilly & Edvan",
+              "description": "Emoção da cerimônia de casamento registrada em vídeo vertical.",
+              "thumbnailUrl": "https://sarahfelinto.com.br/images/casamento-entrada-noiva-capa.jpg",
+              "contentUrl": "https://sarahfelinto.com.br/videos/casamento-entrada-noiva.mp4",
+              "uploadDate": "2026-12-06T00:00:00-03:00",
+              "duration": "PT42S"
+            },
+            {
+              "@type": "VideoObject",
+              "position": 6,
+              "name": "Aniversário Ana Clara — Cobertura Infantil",
+              "description": "Momentos em família e registros ágeis para Stories e Reels em aniversário infantil.",
+              "thumbnailUrl": "https://sarahfelinto.com.br/images/aniversario-ana-clara-capa.jpg",
+              "contentUrl": "https://sarahfelinto.com.br/videos/aniversario-ana-clara.mp4",
+              "uploadDate": "2026-12-06T00:00:00-03:00",
+              "duration": "PT47S"
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
