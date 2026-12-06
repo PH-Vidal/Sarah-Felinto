@@ -7,7 +7,7 @@ Site institucional e portfólio one-page de **Sarah Felinto**, com foco em **Cob
 - **Hero de impacto:** apresentação principal com espaço para foto ou vídeo de evento e botão direto para orçamento no WhatsApp.
 - **Sobre Mim:** apresentação pessoal, região de atendimento (`Curitiba e Região`) e link para o Instagram (`@sarahfelintomaker`).
 - **Cobertura & Entregas:** detalhamento das entregas (Stories em tempo real, Reels/TikTok, bastidores e entrevistas rápidas, entrega expressa e material bruto), tipos de evento atendidos e nota sobre prazo e disponibilização via Google Drive.
-- **Portfólio:** vitrine 9:16 com filtros por categoria (*Casamento, Aniversário Infantil, Corporativo, Shows & Entretenimento, Despedida de Solteiro e Social Media*), preparada para vídeos verticais (Reels) e fotos.
+- **Portfólio:** vitrine 9:16 com filtros por categoria (*Casamento, Aniversário Infantil, Corporativo, Shows & Entretenimento, Eventos Sociais e Social Media*), preparada para vídeos verticais (Reels) e fotos.
 - **Contato & WhatsApp flutuante:** links diretos para WhatsApp `(41) 99168-5754`, Instagram `@sarahfelintomaker` e e-mail `contato.sarahfelinto@gmail.com`.
 
 ## Como adicionar as mídias novas quando a Sarah enviar
