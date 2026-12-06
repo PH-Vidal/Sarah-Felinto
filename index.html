@@ -135,23 +135,16 @@
 
                 <div class="hero-media">
                     <div class="hero-frame">
-                        <!--
-                          DESTAQUE DO HERO (quando a Sarah enviar o vídeo ou foto principal):
-                          Opção 1 — Vídeo em loop silencioso:
-                          <video src="videos/hero-evento.mp4" poster="images/hero-evento-poster.jpg" autoplay muted loop playsinline></video>
-
-                          Opção 2 — Foto de destaque:
-                          <img src="images/hero-evento.jpg" alt="Bastidores de cobertura audiovisual de evento por Sarah Felinto" width="900" height="1125" fetchpriority="high">
-                        -->
-                        <div class="media-placeholder hero-placeholder" aria-label="Espaço reservado para foto ou vídeo de destaque de evento">
-                            <span class="placeholder-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                    <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                </svg>
-                            </span>
-                            <span class="placeholder-kicker">Destaque Audiovisual</span>
-                            <p class="placeholder-note">Espaço preparado para vídeo ou foto de impacto de evento</p>
-                        </div>
+                        <video
+                            src="videos/aniversario-luiza.mp4"
+                            poster="images/aniversario-luiza-capa.jpg"
+                            autoplay
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata"
+                            aria-label="Destaque audiovisual — cobertura do aniversário da Luiza por Sarah Felinto"
+                        ></video>
                     </div>
                 </div>
             </div>
@@ -162,13 +155,12 @@
             <div class="container">
                 <div class="about-content">
                     <div class="about-photo-wrap">
-                        <!-- Substitua images/sarah-felinto-perfil.jpg pela nova foto da Sarah quando ela enviar -->
                         <img
                             src="images/sarah-felinto-perfil.jpg"
-                            alt="Retrato de Sarah Felinto, especialista em Cobertura de Eventos e Audiovisual"
+                            alt="Retrato de Sarah Felinto segurando o celular, especialista em Conteúdo Mobile, Cobertura de Eventos e Audiovisual"
                             class="profile-pic"
-                            width="720"
-                            height="900"
+                            width="1333"
+                            height="2000"
                             loading="lazy"
                             decoding="async"
                         >
@@ -177,10 +169,10 @@
                         <span class="eyebrow">Sobre mim</span>
                         <h2>Olá! Sou Sarah Felinto</h2>
                         <p>
-                            Com atuação em cobertura de eventos, audiovisual, publicidade e social media, ajudo pessoas, marcas e profissionais a registrarem e se destacarem no digital, unindo estratégia, olhar sensível e criatividade para construir uma comunicação autêntica, relevante e impactante.
+                            Trabalho com produção de conteúdo desde 2024, quando comecei como voluntária de fotografia e vídeo em eventos institucionais.
                         </p>
                         <p class="about-highlight">
-                            Meu objetivo é eternizar momentos, potencializar resultados e fortalecer a presença de quem acredita no poder de uma comunicação bem posicionada.
+                            Hoje, faço cobertura de eventos, produzo vídeos institucionais e conteúdo criativo para redes sociais.
                         </p>
                         <div class="about-meta">
                             <span class="meta-item">
@@ -258,9 +250,8 @@
                     <ul class="event-tags">
                         <li>Casamentos</li>
                         <li>Aniversários Infantis</li>
-                        <li>Eventos Corporativos</li>
                         <li>Shows &amp; Entretenimento</li>
-                        <li>Eventos Sociais</li>
+                        <li>Eventos Sociais e Corporativos</li>
                         <li>Vídeos Institucionais</li>
                     </ul>
                 </div>
@@ -308,135 +299,94 @@
                     <button type="button" class="filter-btn" data-filter="aniversario" aria-pressed="false">Aniversário Infantil</button>
                     <button type="button" class="filter-btn" data-filter="corporativo" aria-pressed="false">Corporativo</button>
                     <button type="button" class="filter-btn" data-filter="entretenimento" aria-pressed="false">Shows &amp; Entretenimento</button>
+                    <!-- Ocultos temporariamente até chegarem vídeos dessas categorias:
                     <button type="button" class="filter-btn" data-filter="eventos-sociais" aria-pressed="false">Eventos Sociais</button>
                     <button type="button" class="filter-btn" data-filter="social-media" aria-pressed="false">Social Media</button>
+                    -->
                 </div>
 
-                <!--
-                  COMO ADICIONAR VÍDEOS VERTICAIS (REELS 9:16) OU FOTOS:
-                  Dentro de qualquer .portfolio-media, substitua o .media-placeholder por:
-
-                  Para VÍDEO VERTICAL (MP4):
-                  <video class="reel-video" src="videos/casamento-01.mp4" poster="images/casamento-01-capa.jpg" playsinline loop preload="metadata"></video>
-                  <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo">
-                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
-                  </button>
-
-                  Para FOTO VERTICAL:
-                  <img src="images/casamento-01.jpg" alt="Descrição da foto do evento" width="720" height="1280" loading="lazy" decoding="async">
-                -->
                 <div class="portfolio-grid" data-portfolio-grid>
                     <article class="portfolio-card" data-category="casamento">
                         <div class="portfolio-media">
-                            <div class="media-placeholder reel-placeholder">
-                                <span class="placeholder-badge">Reels 9:16</span>
-                                <span class="placeholder-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                    </svg>
-                                </span>
-                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
-                            </div>
+                            <video class="reel-video" src="videos/casamento-making-of.mp4" poster="images/casamento-making-of-capa.jpg" playsinline loop preload="metadata"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Making Of da Noiva">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
                         </div>
                         <div class="portfolio-info">
                             <span class="portfolio-tag">Casamento</span>
-                            <h3>Cobertura de Casamento</h3>
-                            <p>Stories em tempo real, bastidores e vídeo vertical.</p>
+                            <h3>Making Of da Noiva</h3>
+                            <p>Casamento Camilly &amp; Edvan — bastidores e preparativos com estética leve.</p>
                         </div>
                     </article>
 
                     <article class="portfolio-card" data-category="aniversario">
                         <div class="portfolio-media">
-                            <div class="media-placeholder reel-placeholder">
-                                <span class="placeholder-badge">Reels 9:16</span>
-                                <span class="placeholder-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                    </svg>
-                                </span>
-                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
-                            </div>
+                            <video class="reel-video" src="videos/aniversario-luiza.mp4" poster="images/aniversario-luiza-capa.jpg" playsinline loop preload="metadata"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Aniversário da Luiza">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
                         </div>
                         <div class="portfolio-info">
                             <span class="portfolio-tag">Aniversário Infantil</span>
-                            <h3>Aniversário Infantil</h3>
-                            <p>Detalhes espontâneos, família e edição leve para redes.</p>
+                            <h3>Aniversário da Luiza</h3>
+                            <p>Detalhes da decoração, espontaneidade e edição leve para redes.</p>
                         </div>
                     </article>
 
                     <article class="portfolio-card" data-category="corporativo">
                         <div class="portfolio-media">
-                            <div class="media-placeholder reel-placeholder">
-                                <span class="placeholder-badge">Reels 9:16</span>
-                                <span class="placeholder-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                    </svg>
-                                </span>
-                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
-                            </div>
+                            <video class="reel-video" src="videos/rfk-cerimonia.mp4" poster="images/rfk-cerimonia-capa.jpg" playsinline loop preload="metadata"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Inauguração Grupo RFK">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
                         </div>
                         <div class="portfolio-info">
                             <span class="portfolio-tag">Corporativo</span>
-                            <h3>Eventos Corporativos</h3>
-                            <p>Cobertura audiovisual, entrevistas rápidas e bastidores.</p>
+                            <h3>Inauguração Grupo RFK</h3>
+                            <p>Cobertura audiovisual de cerimônia corporativa e bastidores.</p>
                         </div>
                     </article>
 
                     <article class="portfolio-card" data-category="entretenimento">
                         <div class="portfolio-media">
-                            <div class="media-placeholder reel-placeholder">
-                                <span class="placeholder-badge">Reels 9:16</span>
-                                <span class="placeholder-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                    </svg>
-                                </span>
-                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
-                            </div>
+                            <video class="reel-video" src="videos/rfk-festa-show.mp4" poster="images/rfk-festa-show-capa.jpg" playsinline loop preload="metadata"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo RFK Festa e Show">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
                         </div>
                         <div class="portfolio-info">
                             <span class="portfolio-tag">Shows &amp; Entretenimento</span>
-                            <h3>Shows &amp; Entretenimento</h3>
+                            <h3>RFK — Festa &amp; Show</h3>
                             <p>Energia do palco e do público em cobertura dinâmica.</p>
                         </div>
                     </article>
 
-                    <article class="portfolio-card" data-category="eventos-sociais">
+                    <article class="portfolio-card" data-category="casamento">
                         <div class="portfolio-media">
-                            <div class="media-placeholder reel-placeholder">
-                                <span class="placeholder-badge">Reels 9:16</span>
-                                <span class="placeholder-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                    </svg>
-                                </span>
-                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
-                            </div>
+                            <video class="reel-video" src="videos/casamento-entrada-noiva.mp4" poster="images/casamento-entrada-noiva-capa.jpg" playsinline loop preload="metadata"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Entrada da Noiva">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
                         </div>
                         <div class="portfolio-info">
-                            <span class="portfolio-tag">Eventos Sociais</span>
-                            <h3>Eventos Sociais</h3>
-                            <p>Registros autênticos, bastidores e edição ágil para Stories e Reels.</p>
+                            <span class="portfolio-tag">Casamento</span>
+                            <h3>Entrada da Noiva</h3>
+                            <p>Casamento Camilly &amp; Edvan — emoção da cerimônia em vídeo vertical.</p>
                         </div>
                     </article>
 
-                    <article class="portfolio-card" data-category="social-media">
+                    <article class="portfolio-card" data-category="aniversario">
                         <div class="portfolio-media">
-                            <div class="media-placeholder reel-placeholder">
-                                <span class="placeholder-badge">Reels 9:16</span>
-                                <span class="placeholder-icon" aria-hidden="true">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                                        <polygon points="8 5 19 12 8 19 8 5"></polygon>
-                                    </svg>
-                                </span>
-                                <span class="placeholder-caption">Em breve • Vídeo / Foto</span>
-                            </div>
+                            <video class="reel-video" src="videos/aniversario-ana-clara.mp4" poster="images/aniversario-ana-clara-capa.jpg" playsinline loop preload="metadata"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Aniversário Ana Clara">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
                         </div>
                         <div class="portfolio-info">
-                            <span class="portfolio-tag">Social Media</span>
-                            <h3>Vídeos Institucionais</h3>
-                            <p>Produção audiovisual sob medida para marcas e negócios.</p>
+                            <span class="portfolio-tag">Aniversário Infantil</span>
+                            <h3>Aniversário Ana Clara</h3>
+                            <p>Momentos em família e registros ágeis para Stories e Reels.</p>
                         </div>
                     </article>
                 </div>
