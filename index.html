@@ -153,6 +153,19 @@
               "position": 3,
               "item": {
                 "@type": "VideoObject",
+                "name": "Agrotis & Café Bela Esperança — Vídeo Institucional",
+                "description": "Vídeo institucional destacando parceria, rotina e história da marca em formato vertical para redes sociais.",
+                "thumbnailUrl": "https://sarahfelinto.com.br/images/institucional-agrotis-cafe-capa.jpg",
+                "contentUrl": "https://sarahfelinto.com.br/videos/institucional-agrotis-cafe.mp4",
+                "uploadDate": "2026-12-08T00:00:00-03:00",
+                "duration": "PT1M9S"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "VideoObject",
                 "name": "Inauguração Grupo RFK — Evento Corporativo",
                 "description": "Cobertura audiovisual de cerimônia corporativa e bastidores em vídeo vertical.",
                 "thumbnailUrl": "https://sarahfelinto.com.br/images/rfk-cerimonia-capa.jpg",
@@ -163,7 +176,33 @@
             },
             {
               "@type": "ListItem",
-              "position": 4,
+              "position": 5,
+              "item": {
+                "@type": "VideoObject",
+                "name": "Decoração da Festa — Casamento Camilly & Edvan",
+                "description": "Detalhes da decoração da festa de casamento, flores e mesa de doces registrados em vídeo vertical.",
+                "thumbnailUrl": "https://sarahfelinto.com.br/images/casamento-decoracao-festa-capa.jpg",
+                "contentUrl": "https://sarahfelinto.com.br/videos/casamento-decoracao-festa.mp4",
+                "uploadDate": "2026-12-08T00:00:00-03:00",
+                "duration": "PT21S"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "VideoObject",
+                "name": "Ricardo Souza — Fisioterapeuta — Vídeo Institucional",
+                "description": "Vídeo institucional para redes sociais apresentando atendimento clínico com foco em autoridade profissional.",
+                "thumbnailUrl": "https://sarahfelinto.com.br/images/institucional-ricardo-souza-capa.jpg",
+                "contentUrl": "https://sarahfelinto.com.br/videos/institucional-ricardo-souza.mp4",
+                "uploadDate": "2026-12-08T00:00:00-03:00",
+                "duration": "PT47S"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
               "item": {
                 "@type": "VideoObject",
                 "name": "RFK — Festa & Show",
@@ -176,20 +215,7 @@
             },
             {
               "@type": "ListItem",
-              "position": 5,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Entrada da Noiva — Casamento Camilly & Edvan",
-                "description": "Emoção da cerimônia de casamento registrada em vídeo vertical.",
-                "thumbnailUrl": "https://sarahfelinto.com.br/images/casamento-entrada-noiva-capa.jpg",
-                "contentUrl": "https://sarahfelinto.com.br/videos/casamento-entrada-noiva.mp4",
-                "uploadDate": "2026-12-06T00:00:00-03:00",
-                "duration": "PT42S"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 6,
+              "position": 8,
               "item": {
                 "@type": "VideoObject",
                 "name": "Aniversário Ana Clara — Cobertura Infantil",
@@ -418,7 +444,7 @@
                     <span class="eyebrow">Portfólio</span>
                     <h2>Reels &amp; Registros de Eventos</h2>
                     <p class="section-subtitle">
-                        Explore diferentes formatos de cobertura em vídeo vertical e registros reais.
+                        Explore diferentes formatos de cobertura de eventos, vídeos institucionais e registros reais em formato vertical.
                     </p>
                 </div>
 
@@ -426,6 +452,7 @@
                     <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Todos</button>
                     <button type="button" class="filter-btn" data-filter="casamento" aria-pressed="false">Casamento</button>
                     <button type="button" class="filter-btn" data-filter="aniversario" aria-pressed="false">Aniversário Infantil</button>
+                    <button type="button" class="filter-btn" data-filter="institucional" aria-pressed="false">Institucional</button>
                     <button type="button" class="filter-btn" data-filter="corporativo" aria-pressed="false">Corporativo</button>
                     <button type="button" class="filter-btn" data-filter="entretenimento" aria-pressed="false">Shows &amp; Entretenimento</button>
                     <!-- Ocultos temporariamente até chegarem vídeos dessas categorias:
@@ -434,7 +461,7 @@
                     -->
                 </div>
 
-                <div class="portfolio-grid" data-portfolio-grid>
+                <div id="portfolio-grid" class="portfolio-grid" data-portfolio-grid>
                     <article class="portfolio-card" data-category="casamento">
                         <div class="portfolio-media">
                             <video class="reel-video" src="videos/casamento-making-of.mp4" poster="images/casamento-making-of-capa.jpg" playsinline loop preload="none"></video>
@@ -463,6 +490,20 @@
                         </div>
                     </article>
 
+                    <article class="portfolio-card" data-category="institucional">
+                        <div class="portfolio-media">
+                            <video class="reel-video" src="videos/institucional-agrotis-cafe.mp4" poster="images/institucional-agrotis-cafe-capa.jpg" playsinline loop preload="none"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo institucional Agrotis e Café Bela Esperança">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Institucional</span>
+                            <h3>Agrotis &amp; Café Bela Esperança</h3>
+                            <p>Vídeo institucional destacando parceria, rotina e história da marca.</p>
+                        </div>
+                    </article>
+
                     <article class="portfolio-card" data-category="corporativo">
                         <div class="portfolio-media">
                             <video class="reel-video" src="videos/rfk-cerimonia.mp4" poster="images/rfk-cerimonia-capa.jpg" playsinline loop preload="none"></video>
@@ -474,6 +515,34 @@
                             <span class="portfolio-tag">Corporativo</span>
                             <h3>Inauguração Grupo RFK</h3>
                             <p>Cobertura audiovisual de cerimônia corporativa e bastidores.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="casamento">
+                        <div class="portfolio-media">
+                            <video class="reel-video" src="videos/casamento-decoracao-festa.mp4" poster="images/casamento-decoracao-festa-capa.jpg" playsinline loop preload="none"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Decoração da Festa">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Casamento</span>
+                            <h3>Decoração da Festa</h3>
+                            <p>Casamento Camilly &amp; Edvan — detalhes da decoração, flores e mesa de doces.</p>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card" data-category="institucional">
+                        <div class="portfolio-media">
+                            <video class="reel-video" src="videos/institucional-ricardo-souza.mp4" poster="images/institucional-ricardo-souza-capa.jpg" playsinline loop preload="none"></video>
+                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo institucional Ricardo Souza Fisioterapeuta">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
+                            </button>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-tag">Institucional</span>
+                            <h3>Ricardo Souza — Fisioterapeuta</h3>
+                            <p>Conteúdo institucional para redes sociais com foco em autoridade profissional.</p>
                         </div>
                     </article>
 
@@ -491,20 +560,6 @@
                         </div>
                     </article>
 
-                    <article class="portfolio-card" data-category="casamento">
-                        <div class="portfolio-media">
-                            <video class="reel-video" src="videos/casamento-entrada-noiva.mp4" poster="images/casamento-entrada-noiva-capa.jpg" playsinline loop preload="none"></video>
-                            <button type="button" class="reel-play-btn" aria-label="Reproduzir vídeo Entrada da Noiva">
-                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5"></polygon></svg>
-                            </button>
-                        </div>
-                        <div class="portfolio-info">
-                            <span class="portfolio-tag">Casamento</span>
-                            <h3>Entrada da Noiva</h3>
-                            <p>Casamento Camilly &amp; Edvan — emoção da cerimônia em vídeo vertical.</p>
-                        </div>
-                    </article>
-
                     <article class="portfolio-card" data-category="aniversario">
                         <div class="portfolio-media">
                             <video class="reel-video" src="videos/aniversario-ana-clara.mp4" poster="images/aniversario-ana-clara-capa.jpg" playsinline loop preload="none"></video>
@@ -518,6 +573,20 @@
                             <p>Momentos em família e registros ágeis para Stories e Reels.</p>
                         </div>
                     </article>
+                </div>
+
+                <div class="portfolio-more" hidden>
+                    <button
+                        type="button"
+                        class="portfolio-toggle-btn"
+                        aria-expanded="false"
+                        aria-controls="portfolio-grid"
+                    >
+                        <span class="portfolio-toggle-label">Exibir tudo</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
                 </div>
             </div>
         </section>

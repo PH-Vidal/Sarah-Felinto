@@ -71,14 +71,54 @@ reelVideos.forEach((video) => {
     });
 });
 
-// Filtros por categoria do portfólio
+// Filtros por categoria do portfólio + botão "Exibir tudo"
 const filterButtons = document.querySelectorAll('.filter-btn');
-const portfolioCards = document.querySelectorAll('.portfolio-card');
+const portfolioCards = Array.from(document.querySelectorAll('.portfolio-card'));
+const portfolioMore = document.querySelector('.portfolio-more');
+const portfolioToggleBtn = document.querySelector('.portfolio-toggle-btn');
+const portfolioToggleLabel = document.querySelector('.portfolio-toggle-label');
 
-if (filterButtons.length && portfolioCards.length) {
+if (portfolioCards.length) {
+    let selectedFilter = 'all';
+    let isExpanded = false;
+
+    const getInitialVisibleCount = () => (window.innerWidth > 992 ? 6 : 4);
+
+    const renderPortfolio = () => {
+        const limit = getInitialVisibleCount();
+        let matchingCount = 0;
+
+        portfolioCards.forEach((card) => {
+            const matchesCategory = selectedFilter === 'all' || card.dataset.category === selectedFilter;
+            let shouldShow = false;
+
+            if (matchesCategory) {
+                matchingCount += 1;
+                shouldShow = isExpanded || matchingCount <= limit;
+            }
+
+            card.classList.toggle('is-hidden', !shouldShow);
+
+            if (!shouldShow) {
+                const hiddenVideo = card.querySelector('video');
+                if (hiddenVideo && !hiddenVideo.paused) {
+                    hiddenVideo.pause();
+                }
+            }
+        });
+
+        if (portfolioMore && portfolioToggleBtn && portfolioToggleLabel) {
+            const hasMore = matchingCount > limit;
+            portfolioMore.hidden = !hasMore;
+            portfolioToggleBtn.setAttribute('aria-expanded', String(isExpanded));
+            portfolioToggleLabel.textContent = isExpanded ? 'Mostrar menos' : 'Exibir tudo';
+        }
+    };
+
     filterButtons.forEach((button) => {
         button.addEventListener('click', () => {
-            const selected = button.dataset.filter;
+            selectedFilter = button.dataset.filter;
+            isExpanded = false;
 
             filterButtons.forEach((btn) => {
                 const isActive = btn === button;
@@ -86,17 +126,17 @@ if (filterButtons.length && portfolioCards.length) {
                 btn.setAttribute('aria-pressed', String(isActive));
             });
 
-            portfolioCards.forEach((card) => {
-                const matches = selected === 'all' || card.dataset.category === selected;
-                card.classList.toggle('is-hidden', !matches);
-
-                if (!matches) {
-                    const hiddenVideo = card.querySelector('video');
-                    if (hiddenVideo && !hiddenVideo.paused) {
-                        hiddenVideo.pause();
-                    }
-                }
-            });
+            renderPortfolio();
         });
     });
+
+    if (portfolioToggleBtn) {
+        portfolioToggleBtn.addEventListener('click', () => {
+            isExpanded = !isExpanded;
+            renderPortfolio();
+        });
+    }
+
+    window.addEventListener('resize', renderPortfolio);
+    renderPortfolio();
 }
