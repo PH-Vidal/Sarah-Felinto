@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Atualize a URL abaixo para o domínio definitivo antes de publicar
 Sitemap: https://sarahfelinto.com.br/sitemap.xml
