@@ -1,5 +1,6 @@
 .git
 .venv
+.wrangler
 .gitignore
 README.md
 LICENSE
