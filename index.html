@@ -10,9 +10,10 @@
     <meta name="theme-color" content="#FAF8F4">
 
     <link rel="canonical" href="https://sarahfelinto.com.br/">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="images/favicon-96x96.png" type="image/png" sizes="96x96">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/images/favicon-96x96.png" type="image/png" sizes="96x96">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" sizes="180x180">
 
     <!-- Open Graph / WhatsApp / Instagram / LinkedIn -->
     <meta property="og:type" content="website">
@@ -46,12 +47,24 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://sarahfelinto.com.br/#website",
+          "url": "https://sarahfelinto.com.br/",
+          "name": "Sarah Felinto",
+          "alternateName": "Sarah Felinto Conteúdo Mobile",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://sarahfelinto.com.br/#service"
+          }
+        },
+        {
           "@type": "ProfessionalService",
           "@id": "https://sarahfelinto.com.br/#service",
           "name": "Sarah Felinto — Cobertura de Eventos & Audiovisual",
           "alternateName": "Sarah Felinto Conteúdo Mobile",
           "description": "Cobertura de eventos, conteúdo mobile e produção audiovisual em Curitiba e Região: Stories em tempo real (Storymaker), Reels, bastidores, entrevistas rápidas, vídeos institucionais, entrega expressa e material bruto via Google Drive.",
           "url": "https://sarahfelinto.com.br/",
+          "logo": "https://sarahfelinto.com.br/images/apple-touch-icon.png",
           "image": "https://sarahfelinto.com.br/images/og-image.jpg",
           "telephone": "+55-41-98487-3577",
           "email": "contato.sarahfelinto@gmail.com",
